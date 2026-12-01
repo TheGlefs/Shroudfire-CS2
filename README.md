@@ -296,7 +296,7 @@ Shroudfire uses private CS2 engine calls. Before enabling them, the adapter chec
 | Windows x86-64 | `server.dll` | 34,572,952 | `d310fe5e` |
 | Linux x86-64 | `libserver.so` | 41,630,264 | `236ea2a0` |
 
-Both adapters were reviewed for CS2 **1.42.0.1**, Steam build **26879581**. If you use MultiAddonManager for the Workshop pack, use [v1.7.5](https://github.com/Source2ZE/MultiAddonManager/releases/tag/v1.7.5) for this CS2 build.
+Both adapters support CS2 **1.42.0.1**, including Steam builds **26879581** and **27045800**. If you use MultiAddonManager for the Workshop pack, use [v1.7.5](https://github.com/Source2ZE/MultiAddonManager/releases/tag/v1.7.5) for this CS2 build.
 
 These are the binaries accepted by this source revision. A CS2 update can leave the plugin loaded with its engine adapter disabled. If startup reports `Unsupported server module`, the adapter needs review for the new binary; `sf_enable 1`, a MetaMod update, or recompiling unchanged code cannot resolve it.
 
