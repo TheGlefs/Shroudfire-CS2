@@ -112,9 +112,9 @@ namespace {
 
 // Private CS2 calls stay disabled after a game update until these builds are verified.
 #ifdef _WIN32
-// Windows CS2 1.42.0.1 (Steam build 26879581); native signatures and vtables reviewed.
+// Windows CS2 1.42.0.2 (Steam build 27459479); native signatures and vtables reviewed.
 constexpr std::uintmax_t kServerSize = 34572952;
-constexpr uint32_t kServerCrc32 = 0xd310fe5e;
+constexpr uint32_t kServerCrc32 = 0x591db3c5;
 constexpr size_t kEntitySystemOffset = 88;
 constexpr size_t kChangeTeamVtable = 105;
 constexpr size_t kRespawnVtable = 274;
@@ -122,13 +122,13 @@ constexpr size_t kDropWeaponVtable = 28;
 constexpr size_t kSetStateChangedVtable = 28;
 constexpr size_t kCommitSuicideVtable = 387;
 constexpr size_t kTeleportVtable = 165;
-constexpr size_t kNavPhysicsVtableRva = 0x1a0ae28;
+constexpr size_t kNavPhysicsVtableRva = 0x1a0ae38;
 constexpr size_t kTraceShapeFilterVtable = 3;
 constexpr size_t kPointContentsVtable = 5;
 #else
-// Linux CS2 1.42.0.1 (Steam build 26879581); native signatures and vtables reviewed.
-constexpr std::uintmax_t kServerSize = 41630264;
-constexpr uint32_t kServerCrc32 = 0x236ea2a0;
+// Linux CS2 1.42.0.2 (Steam build 27459479); native signatures and vtables reviewed.
+constexpr std::uintmax_t kServerSize = 41630328;
+constexpr uint32_t kServerCrc32 = 0xa3bafcd8;
 constexpr size_t kEntitySystemOffset = 80;
 constexpr size_t kChangeTeamVtable = 104;
 constexpr size_t kRespawnVtable = 276;
@@ -136,7 +136,7 @@ constexpr size_t kDropWeaponVtable = 29;
 constexpr size_t kSetStateChangedVtable = 29;
 constexpr size_t kCommitSuicideVtable = 387;
 constexpr size_t kTeleportVtable = 164;
-constexpr size_t kNavPhysicsVtableRva = 0x26a97e0;
+constexpr size_t kNavPhysicsVtableRva = 0x26a9820;
 constexpr size_t kTraceShapeFilterVtable = 5;
 constexpr size_t kPointContentsVtable = 6;
 #endif
